@@ -37,6 +37,7 @@ This repository holds only the build recipe, the iOS app shell, the Metal driver
 | Menus: Team Select, Team Create, All-Pro Player Select | Working on macOS, with 3D player models |
 | Exhibition game: coin toss, kickoff, play calling, plays from scrimmage | Working on macOS at 60 FPS |
 | Attract-mode demo game | Runs on an iPhone Duo at 40 to 55 FPS, see [Performance](#performance) |
+| Playing a game on an iPhone Duo | Mostly playable, with hiccups |
 | Profile and save data | The profile is created and found again on the next launch (macOS) |
 
 Known issue: one guest thread keeps a CPU core 80 to 100% busy in menus and in the demo game, on both the Mac and the phone. The cause has not been diagnosed yet. It is the likely limit on the phone's frame rate in the demo game, because the GPU was idle about half the time.
